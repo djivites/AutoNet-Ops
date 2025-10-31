@@ -1,0 +1,7 @@
+
+description: Block YouTube and prioritize Zoom traffic.
+intents:
+  - application: youtube
+    action: block
+  - application: zoom
+    action: prioritize

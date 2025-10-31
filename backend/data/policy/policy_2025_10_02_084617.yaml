@@ -1,0 +1,11 @@
+
+description: Block Facebook and Instagram for 2 minutes.
+intents:
+  - application: facebook
+    action: deny
+    condition:
+      duration: 120
+  - application: instagram
+    action: deny
+    condition:
+      duration: 120
